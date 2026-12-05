@@ -1,0 +1,11 @@
+,value
+Raw observations,5134
+Clean observations,5109
+Exact duplicate rows removed,25
+Missing capacity (unique rows),40
+Nonpositive capacity (unique rows),8
+Detected capacity spikes (unique rows),15
+Missing/invalid resistance (unique rows),20
+Remaining missing capacity,0
+Remaining missing resistance,0
+Cells,9

@@ -1,0 +1,10 @@
+cell_id,chemistry,nominal_capacity_ah,manufacturer
+C01,NMC,5.0,VoltCore
+C02,NMC,5.0,VoltCore
+C03,NMC,5.0,Ampera
+C04,LFP,3.0,FerroCell
+C05,LFP,3.0,FerroCell
+C06,LFP,3.0,Ampera
+C07,NCA,4.8,NickelOne
+C08,NCA,4.8,NickelOne
+C09,NCA,4.8,Ampera
