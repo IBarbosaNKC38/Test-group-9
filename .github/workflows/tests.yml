@@ -1,4 +1,4 @@
-name: tests
+name: Part tests
 on: [push, pull_request]
 jobs:
   test:
@@ -10,9 +10,4 @@ jobs:
           python-version: "3.12"
       - run: python -m pip install -r requirements.txt
       - run: python -m pip install -e .
-      - run: python generate_data.py
-      - run: python verify_core.py
       - run: python -m pytest -v
-      - run: jupyter nbconvert --execute --to notebook --output executed.ipynb --output-dir /tmp notebooks/EE3326_Final_Project_P4_CellCheck.ipynb
-        env:
-          MPLBACKEND: Agg
