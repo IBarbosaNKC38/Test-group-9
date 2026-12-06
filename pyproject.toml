@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "cellcheck"
 version = "1.0.0"
 requires-python = ">=3.10"
-dependencies = ["numpy>=2,<3", "pandas>=2.2,<4", "matplotlib>=3.8,<4"]
+dependencies = ["numpy", "pandas"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
